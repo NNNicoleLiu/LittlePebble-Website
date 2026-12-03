@@ -1,0 +1,29 @@
+/* Shared LittlePebble header and footer on the privacy page. */
+.privacy-page .site-header { position: sticky; top: 0; left: auto; z-index: 50; height: 87px; width: 100%; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; background: #fffaf3f2; backdrop-filter: blur(15px); border-bottom: 1px solid #ead9c880; }
+.privacy-page .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; line-height: .8; letter-spacing: -1px; font-weight: 700; text-transform: uppercase; }
+.privacy-page .brand img { width: 45px; height: 49px; object-fit: contain; }
+.privacy-page .brand em { font-size: 9px; letter-spacing: 2px; font-style: normal; }
+.privacy-page .desktop-nav { display: flex; gap: 31px; font-size: 15px; font-weight: 700; }
+.privacy-page .desktop-nav a { padding: 0; border: 0; }
+.privacy-page .desktop-nav a:hover { color: #eb8244; }
+.privacy-page .header-contact { display: inline-flex; justify-content: center; align-items: center; min-height: 43px; padding: 9px 20px; border: 0; border-radius: 99px; background: #56301f; color: #fffaf3; font-size: 14px; font-weight: 700; }
+.privacy-page .header-contact:hover { background: #32190f; }
+.privacy-page .mobile-nav { display: none; }
+.privacy-page .mobile-nav summary { cursor: pointer; font-weight: 700; }
+.privacy-page .mobile-nav nav { position: absolute; right: 20px; top: 72px; padding: 20px; background: #fffaf3; border: 1px solid #eaddcf; border-radius: 16px; display: grid; gap: 14px; min-width: 160px; }
+.privacy-page main { padding-top: 0; }
+.privacy-page .site-footer { padding: 31px 0; background: #56301f; color: #fffaf3; }
+.privacy-page .site-footer .shell { width: min(1120px, calc(100% - 80px)); margin: auto; }
+.privacy-page .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+.privacy-page .site-footer .brand { font-size: 17px; color: #fffaf3; }
+.privacy-page .site-footer .brand img { width: 38px; height: 42px; }
+.privacy-page .site-footer p, .privacy-page .footer-location { margin: 0; font-size: 13px; color: #e6cbb6; }
+@media (max-width: 1050px) { .privacy-page .site-footer .shell { width: calc(100% - 56px); } }
+@media (max-width: 760px) {
+  .privacy-page .site-header { height: 74px; padding: 0 20px; }
+  .privacy-page .desktop-nav, .privacy-page .header-contact { display: none; }
+  .privacy-page .mobile-nav { display: block; }
+  .privacy-page .site-footer .shell { width: calc(100% - 40px); }
+  .privacy-page .footer-inner { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .privacy-page .footer-location { width: 100%; }
+}
