@@ -238,7 +238,29 @@ img {
 .hero-note {
   font-size: 14px;
   color: #8a7160;
-  margin-top: 21px;
+  margin: 21px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hero-note li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.hero-note li::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 8px;
+  background: #bdcbb2;
+  border-radius: 56% 44% 49% 51% / 61% 53% 47% 39%;
+}
+.hero-note li:nth-child(2)::before {
+  background: #e4d7c4;
+}
+.hero-note li:nth-child(3)::before {
+  background: #d0dce0;
 }
 .hero-art {
   position: relative;
