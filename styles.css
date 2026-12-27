@@ -1189,7 +1189,7 @@ img {
 }
 .product-layout .resource-card {
   display: flex;
-  flex: 0 1 360px;
+  flex: 1 1 360px;
   min-width: 0;
   max-width: 100%;
   flex-direction: column;
@@ -1416,5 +1416,22 @@ img {
   .product-layout .trial-copy,
   .product-layout .trial-detail {
     padding: 28px;
+  }
+}
+
+/* Studio navigation and App Store launch links. */
+.product-layout .closing-store {
+  margin-top: 21px;
+}
+.product-layout .closing p.closing-requirement {
+  margin-top: 10px;
+  font-size: 13px;
+}
+@media (max-width: 1300px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-nav {
+    display: block;
   }
 }

@@ -21,10 +21,14 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <div class="brand">
+      <a
+        class="brand"
+        href="https://www.mahuagamestudio.com/"
+        aria-label="Visit Mahua Game Studio"
+      >
         <img src="assets/mahua-mascot.png" alt="" />
         <span>Mahua<br /><em>Game Studio</em></span>
-      </div>
+      </a>
       <nav class="desktop-nav" aria-label="LittlePebble page navigation">
         <a href="#experience">The app</a>
         <a href="#demo">Demo</a>
@@ -32,13 +36,15 @@
         <a href="#plus">Trial &amp; Plus</a>
         <a href="./privacy/">Privacy</a>
         <a href="#contact">Contact</a>
+        <a href="https://www.mahuagamestudio.com/">The studio</a>
       </nav>
       <details class="mobile-nav">
         <summary>Menu</summary>
         <nav aria-label="LittlePebble page navigation">
           <a href="#experience">The app</a><a href="#demo">Demo</a
           ><a href="#story">Our story</a><a href="#plus">Trial &amp; Plus</a
-          ><a href="./privacy/">Privacy</a><a href="#contact">Contact</a>
+          ><a href="./privacy/">Privacy</a><a href="#contact">Contact</a
+          ><a href="https://www.mahuagamestudio.com/">Visit the studio</a>
         </nav>
       </details>
     </header>
@@ -64,11 +70,14 @@
             now. Find a treasured memory later.
           </p>
           <div class="hero-actions">
-            <a class="button" href="#moments">Discover LittlePebble</a
-            ><a class="quiet-link" href="#story">Why we made it</a>
+            <a
+              class="button"
+              href="https://apps.apple.com/app/littlepebble/id6830909083"
+              >Download on the App Store</a
+            ><a class="quiet-link" href="#moments">Discover LittlePebble</a>
           </div>
           <ul class="hero-note">
-            <li>Coming soon to iPhone &amp; iPad</li>
+            <li>Available on iPhone &amp; iPad</li>
             <li>Requires iOS/iPadOS 18 or later</li>
             <li>English · 中文 (简体 / 繁體) · Français · 日本語 · 한국어</li>
           </ul>
@@ -448,62 +457,6 @@
                 >
               </div>
             </div>
-            <div class="resource-card">
-              <p class="eyebrow">For press &amp; editorial</p>
-              <div class="resource-heading">
-                <span class="resource-icon" aria-hidden="true"
-                  ><svg viewBox="0 0 24 24">
-                    <path
-                      d="M3 19V5a2 2 0 0 1 2-2h4l2 3h8a2 2 0 0 1 2 2v2M3 19h10"
-                    />
-                    <path
-                      d="M17 20s-4-2.2-4-4.6c0-2 2.5-3 4-1.2 1.5-1.8 4-.8 4 1.2C21 17.8 17 20 17 20Z"
-                    /></svg
-                ></span>
-                <h3>Little moments. A story to share.</h3>
-              </div>
-              <p>
-                A little collection of everything you need to introduce
-                LittlePebble.
-              </p>
-              <ul class="resource-list">
-                <li>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="16" rx="2" />
-                    <path d="M3 9h18M7 6.5h.1M10 6.5h.1" /></svg
-                  ><span>The LittlePebble app icon</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="5" y="4" width="16" height="16" rx="2" />
-                    <path d="m7 17 4-4 3 2 3-4 3 4M9 8h.1M3 8v13h13" /></svg
-                  ><span>iPhone &amp; iPad screenshots</span>
-                </li>
-                <li>
-                  <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="3" y="4" width="18" height="16" rx="2" />
-                    <path
-                      d="M8 4v16M16 4v16M3 9h5M3 15h5M16 9h5M16 15h5"
-                    /></svg
-                  ><span>A short demonstration video</span>
-                </li>
-              </ul>
-              <div class="resource-links">
-                <a
-                  class="resource-action resource-action-primary"
-                  href="./PressKit.zip"
-                  download
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path
-                      d="M12 3v12m-5-4 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"
-                    /></svg
-                  >Download press kit</a
-                >
-              </div>
-              <p class="resource-note">
-                ZIP archive · Original-resolution images
-              </p>
-            </div>
             <div class="resource-card resource-contact" id="contact">
               <p class="eyebrow">Get in touch</p>
               <div class="resource-heading">
@@ -564,20 +517,25 @@
             <p>
               Keep a thought. Record your voice. Let the little moments add up.
             </p>
-            <span class="closing-availability"
-              >Coming soon · iPhone &amp; iPad</span
+            <a
+              class="button closing-store"
+              href="https://apps.apple.com/app/littlepebble/id6830909083"
+              >Download on the App Store</a
             >
+            <p class="closing-requirement">
+              Available on iPhone &amp; iPad · Requires iOS/iPadOS 18 or later
+            </p>
           </div>
         </section>
       </div>
     </main>
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <a class="brand" href="https://www.mahuagamestudio.com/"
-          ><img src="assets/mahua-mascot.png" alt="" /><span
+        <div class="brand">
+          <img src="assets/mahua-mascot.png" alt="" /><span
             >Mahua<br /><em>Game Studio</em></span
-          ></a
-        >
+          >
+        </div>
         <p>Small paws. Big play. Little memories.</p>
         <span class="footer-location"
           >Brisbane, Australia · © 2026 Mahua Game Studio</span

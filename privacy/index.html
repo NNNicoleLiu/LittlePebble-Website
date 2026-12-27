@@ -11,16 +11,23 @@
     <link rel="icon" href="../public/mahua-mascot.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="../globals.css" />
     <link rel="stylesheet" href="./privacy-chrome.css" />
   </head>
   <body class="privacy-page">
     <header class="site-header">
-      <div class="brand">
+      <a
+        class="brand"
+        href="https://www.mahuagamestudio.com/"
+        aria-label="Visit Mahua Game Studio"
+      >
         <img src="../assets/mahua-mascot.png" alt="" />
         <span>Mahua<br /><em>Game Studio</em></span>
-      </div>
+      </a>
       <nav class="desktop-nav" aria-label="LittlePebble page navigation">
         <a href="../#experience">The app</a>
         <a href="../#demo">Demo</a>
@@ -28,13 +35,16 @@
         <a href="../#plus">Trial &amp; Plus</a>
         <a href="./">Privacy</a>
         <a href="../#contact">Contact</a>
+        <a href="https://www.mahuagamestudio.com/">The studio</a>
       </nav>
       <details class="mobile-nav">
         <summary>Menu</summary>
         <nav aria-label="LittlePebble page navigation">
           <a href="../#experience">The app</a><a href="../#demo">Demo</a
-          ><a href="../#story">Our story</a><a href="../#plus">Trial &amp; Plus</a
-          ><a href="./">Privacy</a><a href="../#contact">Contact</a>
+          ><a href="../#story">Our story</a
+          ><a href="../#plus">Trial &amp; Plus</a><a href="./">Privacy</a
+          ><a href="../#contact">Contact</a
+          ><a href="https://www.mahuagamestudio.com/">Visit the studio</a>
         </nav>
       </details>
     </header>
@@ -571,11 +581,11 @@
     </main>
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <a class="brand" href="https://www.mahuagamestudio.com/"
-          ><img src="../assets/mahua-mascot.png" alt="" /><span
+        <div class="brand">
+          <img src="../assets/mahua-mascot.png" alt="" /><span
             >Mahua<br /><em>Game Studio</em></span
-          ></a
-        >
+          >
+        </div>
         <p>Small paws. Big play. Little memories.</p>
         <span class="footer-location"
           >Brisbane, Australia · © 2026 Mahua Game Studio</span
