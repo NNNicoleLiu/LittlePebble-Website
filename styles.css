@@ -1355,6 +1355,27 @@ img {
   min-width: 0;
   overflow-wrap: anywhere;
 }
+.product-layout .social-links {
+  display: flex;
+  gap: 12px;
+}
+.product-layout .resource-contact .resource-links {
+  align-items: center;
+}
+.product-layout .resource-card .social-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #e60023;
+  text-decoration: none;
+}
+.product-layout .social-icon img {
+  width: 25px;
+  height: 25px;
+  filter: brightness(0) invert(1);
+}
 .product-layout .resource-contact .resource-action:hover {
   background: #8f3e20;
   border-color: #8f3e20;
